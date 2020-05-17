@@ -1,1 +1,1 @@
-功能说明
+[1.功能说明](https://github.com/sprov065/soga/wiki/%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E)
