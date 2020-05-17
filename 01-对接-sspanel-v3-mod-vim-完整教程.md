@@ -13,7 +13,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/sprov065/soga/master/install.s
 
 ```
 type=sspanel-v3-mod-vim                      # 目前支持 sspanel-v3-mod-vim，其它面板以后更新支持
-api=webapi                                   # 目前支持webapi对接，数据库对接以后更新支持
+api=webapi                                   # 目前支持 webapi 对接，数据库对接以后更新支持
 webapi_url=https://xxx.com/                  # webapi url，填写面板主页地址
 webapi_mukey=xxxx                            # webapi key
 node_id=1                                    # 节点id
