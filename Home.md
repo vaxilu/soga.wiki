@@ -1,1 +1,1 @@
-Welcome to the soga wiki!
+功能说明
