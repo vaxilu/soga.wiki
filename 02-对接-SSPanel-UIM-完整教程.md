@@ -68,3 +68,5 @@ nat 机 tcp 模式也是同理，这里不再举例。
 ```
 soga start
 ```
+
+若出现启动失败的情况，使用 soga status 查看错误信息
