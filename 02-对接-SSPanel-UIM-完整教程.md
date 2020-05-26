@@ -7,7 +7,7 @@ bash <(curl -Ls https://blog.sprov.xyz/soga.sh)
 bash <(curl -Ls https://raw.githubusercontent.com/sprov065/soga/master/install.sh)
 ```
 
-## 第一步，配置soga
+## 第一步，配置 soga
 
 第一次安装完成后，编辑配置文件，配置文件位置在 /etc/soga/soga.conf
 
