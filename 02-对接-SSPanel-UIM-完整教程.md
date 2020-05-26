@@ -7,7 +7,7 @@ bash <(curl -Ls https://blog.sprov.xyz/soga.sh)
 bash <(curl -Ls https://raw.githubusercontent.com/sprov065/soga/master/install.sh)
 ```
 
-## 配置soga
+## 第一步，配置soga
 
 第一次安装完成后，编辑配置文件，配置文件位置在 /etc/soga/soga.conf
 
@@ -23,7 +23,7 @@ key_file=                                    # 证书密钥文件路径，以后
 user_conn_limit=0                            # 限制用户IP数，0代表无限制，默认会优先使用面板设置的限制IP数，在部分旧版面板下可能会获取不到，则使用这个值
 ```
 
-## 配置前端节点
+## 第二步，配置前端节点地址
  - **假设有域名 hk.domain.com，根据具体示例开启或未开启 CDN，服务器 IP 为 1.3.5.7**
  - path 参数需以 / 开头
  - server 参数是显示给用户连接的地址，在开启 CDN 的情况下一定要填 CDN 域名，否则将无法使用 CDN
@@ -63,3 +63,8 @@ nat机 ws + tls，大部分商家不支持80和443访问，所以不能用CDN
 >示例：1.3.5.7;34567;2;ws;tls;path=/v2ray|server=hk.domain.com|host=hk.domain.com|inside_port=34567
 
 nat 机 tcp 模式也是同理，这里不再举例。
+
+## 第三步、启动 soga
+```
+soga start
+```
