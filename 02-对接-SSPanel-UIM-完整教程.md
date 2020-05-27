@@ -12,7 +12,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/sprov065/soga/master/install.s
 第一次安装完成后，编辑配置文件，配置文件位置在 /etc/soga/soga.conf
 
 ```
-type=sspanel-uim                             # 目前支持 sspanel-uim，其它面板以后更新支持
+type=sspanel-uim                             # 必填这个
 api=webapi                                   # 目前支持 webapi 对接，数据库对接以后更新支持
 webapi_url=https://xxx.com/                  # webapi url，填写面板主页地址
 webapi_mukey=xxxx                            # webapi key
