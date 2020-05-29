@@ -30,4 +30,4 @@ check_interval=100                           # 同步前端用户、上报服务
 soga start
 ```
 
-若出现启动失败的情况，使用 soga status 查看错误信息
+若出现启动失败的情况，使用 soga log 查看错误信息
