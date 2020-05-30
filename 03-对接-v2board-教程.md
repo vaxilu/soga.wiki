@@ -1,3 +1,5 @@
+# 确保v2board版本在1.2.5及以上，低于这个版本我没测过
+
 ## 一键安装&更新
 ```
 bash <(curl -Ls https://blog.sprov.xyz/soga.sh)
