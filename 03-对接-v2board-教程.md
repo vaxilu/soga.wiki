@@ -9,7 +9,15 @@ bash <(curl -Ls https://blog.sprov.xyz/soga.sh)
 bash <(curl -Ls https://raw.githubusercontent.com/sprov065/soga/master/install.sh)
 ```
 
-## 第一步，配置 soga
+## 第一步，设置节点
+**如果传输协议为 Websocket，务必要点击<传输协议>旁的<编辑配置>，并填写以下内容，path 可以自定义，以 / 开头**
+```
+{
+  "path": "/"
+}
+```
+
+## 第二步，配置 soga
 
 第一次安装完成后，编辑配置文件，配置文件位置在 /etc/soga/soga.conf
 
@@ -27,7 +35,7 @@ user_speed_limit=0                           # 用户限速，0代表无限制�
 check_interval=100                           # 同步前端用户、上报服务器信息等间隔时间（秒），近似值
 ```
 
-## 第二步、启动 soga
+## 第三步、启动 soga
 ```
 soga start
 ```
