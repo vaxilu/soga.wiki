@@ -23,7 +23,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/sprov065/soga/master/install.s
 
 ```
 type=v2board                                 # 必填这个
-server_type=trojan                           # 必填这个
+server_type=v2ray                            # 必填这个
 api=webapi                                   # 目前支持 webapi 对接，数据库对接以后更新支持
 webapi_url=https://xxx.com/                  # 填写面板主页地址
 webapi_mukey=xxxx                            # v2board面板-系统配置-服务端-通信密钥
