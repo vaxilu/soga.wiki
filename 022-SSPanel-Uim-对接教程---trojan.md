@@ -22,6 +22,8 @@ soga_key=                                    # 授权key，社区版无需填写
 cert_file=                                   # 证书公钥文件路径，以后更新支持自动申请证书，若未开启tls则无需填写
 key_file=                                    # 证书密钥文件路径，以后更新支持自动申请证书，若未开启tls则无需填写
 user_conn_limit=0                            # 限制用户IP数，0代表无限制，默认会优先使用面板设置的限制IP数，在部分旧版面板下可能会获取不到，则使用这个值
+trojan_remote_addr=127.0.0.1                 # trojan 反代地址
+trojan_remote_port=80                        # trojan 反代端口
 ```
 
 ## 第二步，配置前端节点地址
