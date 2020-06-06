@@ -1,4 +1,4 @@
-## 详细图文教程（推荐）：
+## 详细图文教程（推荐）
 
 https://blog.sprov.xyz/2020/06/06/sspanel-uim-v2ray-trojan/
 
