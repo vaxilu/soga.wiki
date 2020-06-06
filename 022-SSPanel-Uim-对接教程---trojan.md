@@ -1,3 +1,7 @@
+## 详细图文教程（推荐）
+
+https://blog.sprov.xyz/2020/06/06/sspanel-uim-v2ray-trojan/
+
 ## 一键安装&更新
 ```
 bash <(curl -Ls https://blog.sprov.xyz/soga.sh)
