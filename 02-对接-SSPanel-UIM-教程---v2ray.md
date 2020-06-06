@@ -13,6 +13,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/sprov065/soga/master/install.s
 
 ```
 type=sspanel-uim                             # 必填这个
+server_type=v2ray                            # 必填这个
 api=webapi                                   # 目前支持 webapi 对接，数据库对接以后更新支持
 webapi_url=https://xxx.com/                  # webapi url，填写面板主页地址
 webapi_mukey=xxxx                            # webapi key
@@ -70,3 +71,7 @@ soga start
 ```
 
 若出现启动失败的情况，使用 soga log 查看错误信息
+
+加入我们：[Telegram群组](https://t.me/soga_v2ray)
+
+购买商业版：[联系sprov](https://t.me/sprov)
