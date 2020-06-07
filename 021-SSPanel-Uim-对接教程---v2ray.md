@@ -41,7 +41,7 @@ IP;用户连接的端口;alterId;(tls或不填);(tcp或ws);path=/xxx|host=xxxx.c
 
 ### tcp 示例，请注意 tcp 前面有两个分号
 ```
-ip;12345;2;tcp;;server=域名
+ip;12345;2;;tcp;server=域名
 ```
 ```
 示例：1.3.5.7;12345;2;;tcp;server=hk.domain.com
