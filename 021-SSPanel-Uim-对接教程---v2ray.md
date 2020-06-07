@@ -36,23 +36,23 @@ user_conn_limit=0                            # 限制用户IP数，0代表无限
 
 ### 节点地址格式：
 ```
-IP;用户连接的端口;alterId;(tcp或ws);(tls或不填);path=/xxx|host=xxxx.com|server=xxx.com|inside_port=xxx
+IP;用户连接的端口;alterId;(tls或不填);(tcp或ws);path=/xxx|host=xxxx.com|server=xxx.com|inside_port=xxx
 ```
 
-### tcp 示例，请注意 tcp 后面有两个分号
+### tcp 示例，请注意 tcp 前面有两个分号
 ```
 ip;12345;2;tcp;;server=域名
 ```
 ```
-示例：1.3.5.7;12345;2;tcp;;server=hk.domain.com
+示例：1.3.5.7;12345;2;;tcp;server=hk.domain.com
 ```
 
 ### tcp + tls 示例
 ```
-ip;12345;2;tcp;tls;server=域名|host=域名
+ip;12345;2;tls;tcp;server=域名|host=域名
 ```
 ```
-示例：1.3.5.7;12345;2;tcp;tls;server=hk.domain.com|host=hk.domain.com
+示例：1.3.5.7;12345;2;tls;tcp;server=hk.domain.com|host=hk.domain.com
 ```
 
 ### ws 示例，若不用CDN，可以去掉host
@@ -60,7 +60,7 @@ ip;12345;2;tcp;tls;server=域名|host=域名
 ip;80;2;ws;;path=/xxx|server=域名|host=CDN域名
 ```
 ```
-示例：1.3.5.7;80;2;ws;;path=/v2ray|server=hk.domain.com|host=hk.domain.com
+示例：1.3.5.7;80;2;;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com
 ```
 
 ### ws + tls 示例，若不用CDN，可以去掉host
@@ -68,23 +68,23 @@ ip;80;2;ws;;path=/xxx|server=域名|host=CDN域名
 ip;443;2;ws;tls;path=/xxx|server=域名|host=CDN域名
 ```
 ```
-示例：1.3.5.7;443;2;ws;tls;path=/v2ray|server=hk.domain.com|host=hk.domain.com
+示例：1.3.5.7;443;2;tls;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com
 ```
 
 ### nat机 ws
 ```
-ip;NAT外部端口;2;ws;;path=/xxx|server=域名|host=CDN域名|inside_port=NAT内部端口
+ip;NAT外部端口;2;;ws;path=/xxx|server=域名|host=CDN域名|inside_port=NAT内部端口
 ```
 ```
-示例：1.3.5.7;34567;2;ws;;path=/v2ray|server=hk.domain.com|host=hk.domain.com|inside_port=34567
+示例：1.3.5.7;34567;2;;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com|inside_port=34567
 ```
 
 ### nat机 ws + tls，大部分商家不支持80和443访问，所以不能用CDN
 ```
-ip;NAT外部端口;2;ws;tls;path=/xxx|server=域名|host=域名|inside_port=NAT内部端口
+ip;NAT外部端口;2;tls;ws;path=/xxx|server=域名|host=域名|inside_port=NAT内部端口
 ```
 ```
-示例：1.3.5.7;34567;2;ws;tls;path=/v2ray|server=hk.domain.com|host=hk.domain.com|inside_port=34567
+示例：1.3.5.7;34567;2;tls;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com|inside_port=34567
 ```
 
 nat 机 tcp 模式也是同理，这里不再举例。
