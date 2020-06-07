@@ -34,38 +34,58 @@ user_conn_limit=0                            # 限制用户IP数，0代表无限
  - server 参数是显示给用户连接的地址，在开启 CDN 的情况下一定要填 CDN 域名，否则将无法使用 CDN
  - NAT 时使用 inside_port，inside_port 表示节点内部监听的端口，当 NAT 商家提供给你的外部端口和你服务器监听的内部端口不一致时使用
 
-节点地址格式：
->IP;用户连接的端口;alterId;(tcp或ws);(tls或不填);path=/xxx|host=xxxx.com|server=xxx.com|inside_port=xxx
+### 节点地址格式：
+```
+IP;用户连接的端口;alterId;(tcp或ws);(tls或不填);path=/xxx|host=xxxx.com|server=xxx.com|inside_port=xxx
+```
 
-tcp 示例，请注意 tcp 后面有两个分号
->ip;12345;2;tcp;;server=域名
+### tcp 示例，请注意 tcp 后面有两个分号
+```
+ip;12345;2;tcp;;server=域名
+```
+```
+示例：1.3.5.7;12345;2;tcp;;server=hk.domain.com
+```
 
->示例：1.3.5.7;12345;2;tcp;;server=hk.domain.com
+### tcp + tls 示例
+```
+ip;12345;2;tcp;tls;server=域名|host=域名
+```
+```
+示例：1.3.5.7;12345;2;tcp;tls;server=hk.domain.com|host=hk.domain.com
+```
 
-tcp + tls 示例
->ip;12345;2;tcp;tls;server=域名|host=域名
+### ws 示例，若不用CDN，可以去掉host
+```
+ip;80;2;ws;;path=/xxx|server=域名|host=CDN域名
+```
+```
+示例：1.3.5.7;80;2;ws;;path=/v2ray|server=hk.domain.com|host=hk.domain.com
+```
 
->示例：1.3.5.7;12345;2;tcp;tls;server=hk.domain.com|host=hk.domain.com
+### ws + tls 示例，若不用CDN，可以去掉host
+```
+ip;443;2;ws;tls;path=/xxx|server=域名|host=CDN域名
+```
+```
+示例：1.3.5.7;443;2;ws;tls;path=/v2ray|server=hk.domain.com|host=hk.domain.com
+```
 
-ws 示例，若不用CDN，可以去掉host
->ip;80;2;ws;;path=/xxx|server=域名|host=CDN域名
+### nat机 ws
+```
+ip;NAT外部端口;2;ws;;path=/xxx|server=域名|host=CDN域名|inside_port=NAT内部端口
+```
+```
+示例：1.3.5.7;34567;2;ws;;path=/v2ray|server=hk.domain.com|host=hk.domain.com|inside_port=34567
+```
 
->示例：1.3.5.7;80;2;ws;;path=/v2ray|server=hk.domain.com|host=hk.domain.com
-
-ws + tls 示例，若不用CDN，可以去掉host
->ip;443;2;ws;tls;path=/xxx|server=域名|host=CDN域名
-
->示例：1.3.5.7;443;2;ws;tls;path=/v2ray|server=hk.domain.com|host=hk.domain.com
-
-nat机 ws
->ip;NAT外部端口;2;ws;;path=/xxx|server=域名|host=CDN域名|inside_port=NAT内部端口
-
->示例：1.3.5.7;34567;2;ws;;path=/v2ray|server=hk.domain.com|host=hk.domain.com|inside_port=34567
-
-nat机 ws + tls，大部分商家不支持80和443访问，所以不能用CDN
->ip;NAT外部端口;2;ws;tls;path=/xxx|server=域名|host=域名|inside_port=NAT内部端口
-
->示例：1.3.5.7;34567;2;ws;tls;path=/v2ray|server=hk.domain.com|host=hk.domain.com|inside_port=34567
+### nat机 ws + tls，大部分商家不支持80和443访问，所以不能用CDN
+```
+ip;NAT外部端口;2;ws;tls;path=/xxx|server=域名|host=域名|inside_port=NAT内部端口
+```
+```
+示例：1.3.5.7;34567;2;ws;tls;path=/v2ray|server=hk.domain.com|host=hk.domain.com|inside_port=34567
+```
 
 nat 机 tcp 模式也是同理，这里不再举例。
 
