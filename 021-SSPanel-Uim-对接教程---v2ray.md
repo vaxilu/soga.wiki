@@ -57,7 +57,7 @@ ip;12345;2;tls;tcp;server=域名|host=域名
 
 ### ws 示例，若不用CDN，可以去掉host
 ```
-ip;80;2;ws;;path=/xxx|server=域名|host=CDN域名
+ip;80;2;;ws;path=/xxx|server=域名|host=CDN域名
 ```
 ```
 示例：1.3.5.7;80;2;;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com
