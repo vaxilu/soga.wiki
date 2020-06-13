@@ -94,7 +94,7 @@ DNS_DP_Key=xxxxx                             # DNSPod API 密钥，注意加 DNS
 hk.aaa.com;port=443
 ```
 
-## nat 示例
+## 偏移端口
 >加入偏移端口后，后端实际监听12345端口，用户连接443端口
 ```
 hk.aaa.com;port=443#12345
