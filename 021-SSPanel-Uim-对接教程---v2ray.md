@@ -123,23 +123,25 @@ ip;443;2;ws;tls;path=/xxx|server=域名|host=CDN域名
 示例：1.3.5.7;443;2;tls;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com
 ```
 
-## nat机 ws
+## 偏移端口 ws
+>当用户连接端口与程序监听端口不一致时使用
 ```
-ip;NAT外部端口;2;;ws;path=/xxx|server=域名|host=CDN域名|inside_port=NAT内部端口
+ip;用户连接端口;2;;ws;path=/xxx|server=域名|host=CDN域名|inside_port=实际监听端口
 ```
 ```
 示例：1.3.5.7;34567;2;;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com|inside_port=34567
 ```
 
-## nat机 ws + tls，大部分商家不支持80和443访问，所以不能用CDN
+## 偏移端口 ws + tls
+>当用户连接端口与程序监听端口不一致时使用
 ```
-ip;NAT外部端口;2;tls;ws;path=/xxx|server=域名|host=域名|inside_port=NAT内部端口
+ip;用户连接端口;2;tls;ws;path=/xxx|server=域名|host=域名|inside_port=实际监听端口
 ```
 ```
 示例：1.3.5.7;34567;2;tls;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com|inside_port=34567
 ```
 
-nat 机 tcp 模式也是同理，这里不再举例。
+tcp 模式也是同理，这里不再举例。
 
 # 第三步、启动 soga
 ```
