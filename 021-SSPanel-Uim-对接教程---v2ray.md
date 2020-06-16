@@ -135,7 +135,7 @@ ip;监听端口;2;;ws;path=/xxx|server=域名|host=CDN域名|outside_port=用户
 ## 偏移端口 ws + tls
 >当用户连接端口与程序监听端口不一致时使用
 ```
-ip;监听;2;tls;ws;path=/xxx|server=域名|host=域名|outside_port=用户连接端口
+ip;监听端口;2;tls;ws;path=/xxx|server=域名|host=域名|outside_port=用户连接端口
 ```
 ```
 示例：1.3.5.7;443;2;tls;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com|outside_port=34567
