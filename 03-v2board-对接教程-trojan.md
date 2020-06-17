@@ -1,0 +1,96 @@
+# 确保v2board版本在1.1及以上
+
+# 一键安装&更新
+```
+bash <(curl -Ls https://blog.sprov.xyz/soga.sh)
+```
+或者，两个都可以
+```
+bash <(curl -Ls https://raw.githubusercontent.com/sprov065/soga/master/install.sh)
+```
+
+# 第一步，设置节点
+这个简单，在 v2board 添加一个 Trojan 节点就是
+
+# 第二步，配置 soga
+
+第一次安装完成后，编辑配置文件，配置文件位置在 /etc/soga/soga.conf
+
+## 基础配置
+```
+type=v2board                                 # 必填这个
+server_type=trojan                           # 必填这个
+api=webapi                                   # 目前支持 webapi 对接，数据库对接以后更新支持
+webapi_url=https://xxx.com/                  # 填写面板主页地址
+webapi_mukey=xxxx                            # v2board面板-系统配置-服务端-通信密钥
+node_id=1                                    # 节点id
+soga_key=                                    # 授权key，社区版无需填写，最多支持88用户，商业版无限制
+user_conn_limit=0                            # 限制用户连接数，0代表无限制，v2board 必填！！！
+user_speed_limit=0                           # 用户限速，0代表无限制，单位 Mbps，v2board 必填！！！
+check_interval=100                           # 同步前端用户、上报服务器信息等间隔时间（秒），近似值
+trojan_remote_addr=127.0.0.1                 # trojan 反代地址，防止主动探测，务必搭建一个http服务
+trojan_remote_port=80                        # trojan 反代端口，防止主动探测，务必搭建一个http服务
+```
+
+## 配置证书
+>**若未开启 tls，则无需配置证书**
+
+soga 支持三种方式配置证书，任选其一即可
+
+### ① 手动指定证书路径
+ - 以 / 开头的绝对路径
+```
+cert_file=                                   # 手动指定证书路径
+key_file=                                    # 手动指定密钥路径
+```
+
+### ② http 模式自动申请证书（推荐）
+ - 确保服务器中没有其它程序占用 **80** 端口，申请和续签时需要临时使用
+ - 确保域名已解析到本服务器的IP
+ - 确保未开启CDN，若需开启CDN，则推荐方式三
+```
+cert_domain=xxx.com                          # 申请证书的域名
+cert_mode=http                               # 申请模式
+```
+
+### ③ dns 模式自动申请证书
+ - 支持一百多种 DNS 服务商
+ - 此配置方式较复杂，但最通用
+ - 该页面列出了所有支持的 DNS 服务商：https://github.com/acmesh-official/acme.sh/wiki/dnsapi
+
+>CloudFlare 配置示例
+```
+cert_domain=xxx.com                          # 申请证书的域名
+cert_mode=dns                                # 申请模式
+dns_provider=dns_cf                          # DNS 提供商
+
+DNS_CF_Email=xxx@xx.com                      # CF 邮箱，注意加 DNS_ 前缀
+DNS_CF_Key=xxxxx                             # CF API 密钥，注意加 DNS_ 前缀
+```
+
+>DNSPod 配置示例
+```
+cert_domain=xxx.com                          # 申请证书的域名
+cert_mode=dns                                # 申请模式
+dns_provider=dns_dp                          # DNS 提供商
+
+DNS_DP_Id=111                                # DNSPod 用户 id，注意加 DNS_ 前缀
+DNS_DP_Key=xxxxx                             # DNSPod API 密钥，注意加 DNS_ 前缀
+```
+
+其它的 DNS 服务商都能在这个页面找到：https://github.com/acmesh-official/acme.sh/wiki/dnsapi
+
+配置要点：
+ - 找到 DNS 提供商的名称，以 **dns_** 开头，后面跟提供商的缩写
+ - 找到 DNS 提供商所需要配置的内容，**区分大小写**，一般都是 API 密钥之类的，注意要在 soga 配置中加上 **DNS_** 前缀，防止配置冲突
+
+# 第三步、启动 soga
+```
+soga start
+```
+
+若出现启动失败的情况，使用 soga log 查看错误信息
+
+加入我们：[Telegram群组](https://t.me/soga_v2ray)
+
+购买商业版：[联系sprov](https://t.me/sprov)
