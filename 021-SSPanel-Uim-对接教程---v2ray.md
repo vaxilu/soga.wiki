@@ -97,12 +97,12 @@ DNS_DP_Key=xxxxx                             # DNSPod API 密钥，注意加 DNS
 IP;用户连接的端口;alterId;(tls或不填);(tcp或ws);path=/xxx|host=xxxx.com|server=xxx.com|inside_port=xxx
 ```
 
-## tcp 示例，请注意 tcp 前面有两个分号
+## tcp 示例，请注意 tcp 后面有两个分号
 ```
-ip;12345;2;;tcp;server=域名
+ip;12345;2;tcp;;server=域名
 ```
 ```
-示例：1.3.5.7;12345;2;;tcp;server=hk.domain.com
+示例：1.3.5.7;12345;2;tcp;;server=hk.domain.com
 ```
 
 ## tcp + tls 示例
@@ -113,7 +113,7 @@ ip;12345;2;tls;tcp;server=域名|host=域名
 示例：1.3.5.7;12345;2;tls;tcp;server=hk.domain.com|host=hk.domain.com
 ```
 
-## ws 示例，若不用CDN，可以去掉host
+## ws 示例，若不用CDN，可以去掉host，注意ws前有两个分号
 ```
 ip;80;2;;ws;path=/xxx|server=域名|host=CDN域名
 ```
