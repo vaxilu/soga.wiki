@@ -105,6 +105,10 @@ hk.aaa.com;port=443
 ```
 hk.aaa.com;port=443#12345
 ```
+中转使用场景
+```
+hk.aaa.com;port=落地机监听端口#中转机监听端口
+```
 
 
 # 第三步、启动 soga
