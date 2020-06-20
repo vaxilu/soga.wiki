@@ -150,6 +150,6 @@ docker logs name_or_id              # 查看容器日志
 docker restart name_or_id           # 重启容器
 docker stop name_or_id              # 停止容器
 docker start name_or_id             # 启动容器
-docker rm name_or_id                # 强制删除容器
+docker rm name_or_id -f             # 强制删除容器
 ```
 
