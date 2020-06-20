@@ -94,7 +94,7 @@ DNS_DP_Key=xxxxx                             # DNSPod API 密钥，注意加 DNS
 
 ## 节点地址格式：
 ```
-IP;用户连接的端口;alterId;(tls或不填);(tcp或ws);path=/xxx|host=xxxx.com|server=xxx.com|inside_port=xxx
+IP;用户连接的端口;alterId;(tcp或ws);(tls或不填);path=/xxx|host=xxxx.com|server=xxx.com|inside_port=xxx
 ```
 
 ## tcp 示例，请注意 tcp 后面有两个分号
@@ -107,18 +107,18 @@ ip;12345;2;tcp;;server=域名
 
 ## tcp + tls 示例
 ```
-ip;12345;2;tls;tcp;server=域名|host=域名
+ip;12345;2;tcp;tls;server=域名|host=域名
 ```
 ```
-示例：1.3.5.7;12345;2;tls;tcp;server=hk.domain.com|host=hk.domain.com
+示例：1.3.5.7;12345;2;tcp;tls;server=hk.domain.com|host=hk.domain.com
 ```
 
-## ws 示例，若不用CDN，可以去掉host，注意ws前有两个分号
+## ws 示例，若不用CDN，可以去掉host，注意ws后面有两个分号
 ```
-ip;80;2;;ws;path=/xxx|server=域名|host=CDN域名
+ip;80;2;ws;;path=/xxx|server=域名|host=CDN域名
 ```
 ```
-示例：1.3.5.7;80;2;;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com
+示例：1.3.5.7;80;2;ws;;path=/v2ray|server=hk.domain.com|host=hk.domain.com
 ```
 
 ## ws + tls 示例，若不用CDN，可以去掉host
@@ -126,33 +126,33 @@ ip;80;2;;ws;path=/xxx|server=域名|host=CDN域名
 ip;443;2;ws;tls;path=/xxx|server=域名|host=CDN域名
 ```
 ```
-示例：1.3.5.7;443;2;tls;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com
+示例：1.3.5.7;443;2;ws;tls;path=/v2ray|server=hk.domain.com|host=hk.domain.com
 ```
 
 ## 偏移端口 ws
 >当用户连接端口与程序监听端口不一致时使用，例如，中转机器连接端口与后端监听端口不同时
 ```
-ip;监听端口;2;;ws;path=/xxx|server=域名|host=CDN域名|outside_port=用户连接端口
+ip;监听端口;2;ws;;path=/xxx|server=域名|host=CDN域名|outside_port=用户连接端口
 ```
 >中转使用场景解释
 ```
-落地服务器IP;落地服务器监听端口;2;;ws;path=/xxx|server=转发服务器IP或域名|host=CDN域名|outside_port=转发服务器监听端口
+落地服务器IP;落地服务器监听端口;2;ws;;path=/xxx|server=转发服务器IP或域名|host=CDN域名|outside_port=转发服务器监听端口
 ```
 ```
-示例：1.3.5.7;80;2;;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com|outside_port=34567
+示例：1.3.5.7;80;2;ws;;path=/v2ray|server=hk.domain.com|host=hk.domain.com|outside_port=34567
 ```
 
 ## 偏移端口 ws + tls
 >当用户连接端口与程序监听端口不一致时使用，例如，中转机器连接端口与后端监听端口不同时
 ```
-ip;监听端口;2;tls;ws;path=/xxx|server=域名|host=CDN域名|outside_port=用户连接端口
+ip;监听端口;2;ws;tls;path=/xxx|server=域名|host=CDN域名|outside_port=用户连接端口
 ```
 >中转使用场景解释
 ```
-落地服务器IP;落地服务器监听端口;2;tls;ws;path=/xxx|server=转发服务器IP或域名|host=CDN域名|outside_port=转发服务器监听端口
+落地服务器IP;落地服务器监听端口;2;ws;tls;path=/xxx|server=转发服务器IP或域名|host=CDN域名|outside_port=转发服务器监听端口
 ```
 ```
-示例：1.3.5.7;443;2;tls;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com|outside_port=34567
+示例：1.3.5.7;443;2;ws;tls;path=/v2ray|server=hk.domain.com|host=hk.domain.com|outside_port=34567
 ```
 
 tcp 模式也是同理，这里不再举例。
