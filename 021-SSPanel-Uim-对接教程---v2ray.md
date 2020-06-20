@@ -136,7 +136,7 @@ ip;监听端口;2;;ws;path=/xxx|server=域名|host=CDN域名|outside_port=用户
 ```
 >中转使用场景解释
 ```
-落地服务器IP;落地服务器监听端口;2;tls;ws;path=/xxx|server=转发服务器IP或域名|host=CDN域名|outside_port=转发服务器监听端口
+落地服务器IP;落地服务器监听端口;2;;ws;path=/xxx|server=转发服务器IP或域名|host=CDN域名|outside_port=转发服务器监听端口
 ```
 ```
 示例：1.3.5.7;80;2;;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com|outside_port=34567
