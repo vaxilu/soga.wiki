@@ -130,18 +130,26 @@ ip;443;2;ws;tls;path=/xxx|server=域名|host=CDN域名
 ```
 
 ## 偏移端口 ws
->当用户连接端口与程序监听端口不一致时使用
+>当用户连接端口与程序监听端口不一致时使用，例如，中转机器连接端口与后端监听端口不同时
 ```
 ip;监听端口;2;;ws;path=/xxx|server=域名|host=CDN域名|outside_port=用户连接端口
+```
+>中转使用场景解释
+```
+落地服务器IP;落地服务器监听端口;2;tls;ws;path=/xxx|server=转发服务器IP或域名|host=CDN域名|outside_port=转发服务器监听端口
 ```
 ```
 示例：1.3.5.7;80;2;;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com|outside_port=34567
 ```
 
 ## 偏移端口 ws + tls
->当用户连接端口与程序监听端口不一致时使用
+>当用户连接端口与程序监听端口不一致时使用，例如，中转机器连接端口与后端监听端口不同时
 ```
-ip;监听端口;2;tls;ws;path=/xxx|server=域名|host=域名|outside_port=用户连接端口
+ip;监听端口;2;tls;ws;path=/xxx|server=域名|host=CDN域名|outside_port=用户连接端口
+```
+>中转使用场景解释
+```
+落地服务器IP;落地服务器监听端口;2;tls;ws;path=/xxx|server=转发服务器IP或域名|host=CDN域名|outside_port=转发服务器监听端口
 ```
 ```
 示例：1.3.5.7;443;2;tls;ws;path=/v2ray|server=hk.domain.com|host=hk.domain.com|outside_port=34567
