@@ -141,7 +141,7 @@ docker run --restart=always --name soga -d -v /etc/soga/:/etc/soga/ -p 80:80 -p 
 --cert_mode=http \
 ```
 
-# 常用命令
+# docker 常用命令
 ```
 docker pull sprov065/soga           # 更新 soga 镜像
 docker ps                           # 查看正在运行的容器
@@ -151,5 +151,35 @@ docker restart name_or_id           # 重启容器
 docker stop name_or_id              # 停止容器
 docker start name_or_id             # 启动容器
 docker rm name_or_id -f             # 强制删除容器
+```
+
+# docker-compose.yml
+
+>请自行安装并学习 docker-compose 的基本使用方法
+
+>可用环境变量的方式传参数，注意区分大小写
+
+>添加、修改你自己需要的参数
+
+```
+version: "3"
+services:
+  soga:
+    image: sprov065/soga:latest
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      type: sspanel-uim
+      server_type: v2ray
+      api: webapi
+      webapi_url: https://xxx.com/
+      webapi_mukey: xxxxxx
+      node_id: 0
+      cert_domain: aaa.com
+      cert_mode: http
+    volumes:
+      - "/etc/soga/:/etc/soga/"
 ```
 
