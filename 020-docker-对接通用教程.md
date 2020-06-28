@@ -36,9 +36,14 @@ systemctl enable docker
 |--------------|-------------|------------|
 |type|sspanel-uim|对接的面板，可选:sspanel-uim,v2board|
 |server_type|v2ray|后端类型，可选:v2ray,trojan|
-|api|webapi|对接方式，可选:webapi,database(开发中，暂不可用)|
+|api|webapi|对接方式，可选: webapi,db(支持sspanel-uim，v2board暂时不可用)|
 |webapi_url|无|面板webapi地址，一般就是主页地址|
 |webapi_mukey|无|webapi通信密钥|
+|db_host|无|数据库地址|
+|db_port|3306|数据库端口|
+|db_name|无|数据库名|
+|db_user|root|数据库用户名|
+|db_password|无|数据库密码|
 |node_id|0|节点id|
 |soga_key|无|授权码，社区版无需填写|
 |user_conn_limit|0|限制单个用户连接数，0表示无限制，sspanel优先从面板获取|
