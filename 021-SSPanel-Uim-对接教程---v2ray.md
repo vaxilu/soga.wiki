@@ -25,9 +25,19 @@ bash <(curl -Ls https://raw.githubusercontent.com/sprov065/soga/master/install.s
 ```
 type=sspanel-uim                             # 必填这个
 server_type=v2ray                            # 必填这个
-api=webapi                                   # 目前支持 webapi 对接，数据库对接以后更新支持
+api=webapi                                   # webapi 或 db，表示 webapi 对接或数据库对接
+
+# webapi 对接
 webapi_url=https://xxx.com/                  # webapi url，填写面板主页地址
 webapi_mukey=xxxx                            # webapi key
+
+# 数据库对接
+db_host=db.xxx.com                           # 数据库地址
+db_port=3306                                 # 数据库端口
+db_name=name                                 # 数据库名
+db_user=root                                 # 数据库用户名
+db_password=asdasdasd                        # 数据库密码
+
 node_id=1                                    # 节点id
 soga_key=                                    # 授权key，社区版无需填写，最多支持88用户，商业版无限制
 user_conn_limit=0                            # 限制用户IP数，0代表无限制，默认会优先使用面板设置的限制IP数，在部分旧版面板下可能会获取不到，则使用这个值
