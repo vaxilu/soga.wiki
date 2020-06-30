@@ -36,7 +36,7 @@ systemctl enable docker
 |--------------|-------------|------------|
 |type|sspanel-uim|对接的面板，可选:sspanel-uim,v2board|
 |server_type|v2ray|后端类型，可选:v2ray,trojan|
-|api|webapi|对接方式，可选: webapi,db(支持sspanel-uim，v2board暂时不可用)|
+|api|webapi|对接方式，可选: webapi,db|
 |webapi_url|无|面板webapi地址，一般就是主页地址|
 |webapi_mukey|无|webapi通信密钥|
 |db_host|无|数据库地址|
