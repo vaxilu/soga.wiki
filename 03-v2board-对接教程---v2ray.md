@@ -49,6 +49,8 @@ soga_key=                                    # 授权key，社区版无需填写
 user_conn_limit=0                            # 限制用户连接数，0代表无限制，v2board 必填！！！
 user_speed_limit=0                           # 用户限速，0代表无限制，单位 Mbps，v2board 必填！！！
 check_interval=100                           # 同步前端用户、上报服务器信息等间隔时间（秒），近似值
+
+force_close_ssl=false                        # 设为true可强制关闭tls，即使前端开启tls，soga也不会开启tls，方便用户自行使用nginx、caddy等反代
 ```
 
 ## 配置证书
