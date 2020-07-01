@@ -9,6 +9,24 @@ bash <(curl -Ls https://blog.sprov.xyz/soga.sh)
 bash <(curl -Ls https://raw.githubusercontent.com/sprov065/soga/master/install.sh)
 ```
 
+# 同步时间（重要）
+
+>v2ray 节点需要进行时间同步，时间若与客户端相差太大则无法连接
+
+CentOS 7
+```
+yum install -y ntp
+systemctl enable ntpd
+ntpdate -q 0.rhel.pool.ntp.org
+systemctl restart ntpd
+```
+Debian 9 / Ubuntu 16
+```
+apt-get install -y ntp
+systemctl enable ntp
+systemctl restart ntp
+```
+
 # 第一步，设置节点
 **如果传输协议为 Websocket，务必要点击<传输协议>旁的<编辑配置>，并填写以下内容，path 可以自定义，以 / 开头**
 ```
