@@ -49,6 +49,7 @@ systemctl enable docker
 |user_conn_limit|0|限制单个用户连接数，0表示无限制，sspanel优先从面板获取|
 |user_speed_limit|0|限制单个用户速度，0表示无限制，单位Mbps，sspanel优先从面板获取|
 |check_interval|100|后端上报、检查间隔时间，单位秒|
+|force_close_ssl|false|v2ray有效，设为true可强制关闭tls，即使前端开启tls，soga也不会开启tls，方便用户自行使用nginx、caddy等反代|
 |trojan_remote_addr|无|trojan配置，trojan反代地址|
 |trojan_remote_port|0|trojan配置，trojan反代端口|
 
