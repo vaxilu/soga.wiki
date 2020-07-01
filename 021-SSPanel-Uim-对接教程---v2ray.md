@@ -41,6 +41,8 @@ db_password=asdasdasd                        # 数据库密码
 node_id=1                                    # 节点id
 soga_key=                                    # 授权key，社区版无需填写，最多支持88用户，商业版无限制
 user_conn_limit=0                            # 限制用户IP数，0代表无限制，默认会优先使用面板设置的限制IP数，在部分旧版面板下可能会获取不到，则使用这个值
+
+force_close_ssl=false                        # 设为true可强制关闭tls，即使前端开启tls，soga也不会开启tls，方便用户自行使用nginx、caddy等反代
 ```
 
 ## 配置证书
