@@ -161,12 +161,18 @@ docker rm name_or_id -f             # 强制删除容器
 
 # docker-compose.yml
 
->请自行安装并学习 docker-compose 的基本使用方法
+>请自行学习 docker-compose 的基本使用方法
 
 >可用环境变量的方式传参数，注意区分大小写
 
 >添加、修改你自己需要的参数
 
+## 安装 docker-compose
+```
+curl -L "https://github.com/docker/compose/releases/download/1.26.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+chmod +x /usr/local/bin/docker-compose
+```
+## docker-compose.yml
 ```
 version: "3"
 services:
