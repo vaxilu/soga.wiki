@@ -191,6 +191,7 @@ services:
       node_id: 0
       cert_domain: aaa.com
       cert_mode: http
+      force_close_ssl: 'false'        # 填写 false 或 true 参数值时需要加引号
     volumes:
       - "/etc/soga/:/etc/soga/"
 ```
