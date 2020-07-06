@@ -50,6 +50,7 @@ systemctl enable docker
 |user_speed_limit|0|限制单个用户速度，0表示无限制，单位Mbps，sspanel优先从面板获取|
 |check_interval|100|后端上报、检查间隔时间，单位秒|
 |force_close_ssl|false|v2ray有效，设为true可强制关闭tls，即使前端开启tls，soga也不会开启tls，方便用户自行使用nginx、caddy等反代|
+|forbidden_bit_torrent|false|设为true可禁用bt下载|
 |trojan_remote_addr|无|trojan配置，trojan反代地址|
 |trojan_remote_port|0|trojan配置，trojan反代端口|
 
@@ -191,7 +192,8 @@ services:
       node_id: 0
       cert_domain: aaa.com
       cert_mode: http
-      force_close_ssl: 'false'        # 填写 false 或 true 参数值时需要加引号
+      force_close_ssl: 'false'              # 填写 false 或 true 参数值时需要加引号
+      forbidden_bit_torrent: 'true'         # 填写 false 或 true 参数值时需要加引号
     volumes:
       - "/etc/soga/:/etc/soga/"
 ```
