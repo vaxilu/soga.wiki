@@ -150,7 +150,7 @@ docker run --restart=always --name soga -d -v /etc/soga/:/etc/soga/ -p 80:80 -p 
 
 # docker 常用命令
 ```
-docker pull sprov065/soga           # 更新 soga 镜像
+docker pull sprov065/soga           # 更新 soga 镜像，更新后记得重新启动soga
 docker ps                           # 查看正在运行的容器
 docker ps -a                        # 查看所有容器，包括已运行和未运行的
 docker logs name_or_id              # 查看容器日志
