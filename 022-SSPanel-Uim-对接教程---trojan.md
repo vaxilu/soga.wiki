@@ -43,6 +43,8 @@ soga_key=                                    # 授权key，社区版无需填写
 user_conn_limit=0                            # 限制用户IP数，0代表无限制，默认会优先使用面板设置的限制IP数，在部分旧版面板下可能会获取不到，则使用这个值
 trojan_remote_addr=127.0.0.1                 # trojan 反代地址，防止主动探测，务必搭建一个http服务
 trojan_remote_port=80                        # trojan 反代端口，防止主动探测，务必搭建一个http服务
+
+forbidden_bit_torrent=true                   # 设为true可禁用bt下载
 ```
 
 ## 配置证书
