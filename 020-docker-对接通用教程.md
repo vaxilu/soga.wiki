@@ -34,7 +34,7 @@ systemctl enable docker
 ## 通用参数
 |参数名         |默认值       |说明        |
 |--------------|-------------|------------|
-|type|sspanel-uim|对接的面板，可选:sspanel-uim,v2board|
+|type|sspanel-uim|对接的面板，可选:sspanel-uim,v2board,vnetpanel|
 |server_type|v2ray|后端类型，可选:v2ray,trojan|
 |api|webapi|对接方式，可选: webapi,db|
 |webapi_url|无|面板webapi地址，一般就是主页地址|
