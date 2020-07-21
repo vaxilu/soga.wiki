@@ -61,6 +61,8 @@ check_interval=100                           # 同步前端用户、上报服务
 
 force_close_ssl=false                        # 设为true可强制关闭tls，即使前端开启tls，soga也不会开启tls，方便用户自行使用nginx、caddy等反代
 forbidden_bit_torrent=true                   # 设为true可禁用bt下载
+
+default_dns=8.8.8.8,1.1.1.1                  # 配置默认dns，可在此配置流媒体解锁的dns，以逗号分隔
 ```
 
 ## 配置证书
