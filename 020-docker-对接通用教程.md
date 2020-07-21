@@ -80,6 +80,7 @@ systemctl enable docker
 |--------------|-------------|------------|
 |cert_domain|无|域名|
 |cert_mode|无|必填:http|
+|cert_key_length|无|留空则申请RSA证书，填写ec-256或ec-384则申请ECC证书|
 
 ### ③ dns 验证自动申请证书
  - 支持一百多种 DNS 服务商
@@ -90,6 +91,7 @@ systemctl enable docker
 |--------------|-------------|------------|
 |cert_domain|无|域名|
 |cert_mode|无|必填:dns|
+|cert_key_length|无|留空则申请RSA证书，填写ec-256或ec-384则申请ECC证书|
 |dns_provider|无|DNS服务商名称|
 |DNS_xxx|无|需要配置的邮箱、密钥等|
 |DNS_xxx|无|需要配置的邮箱、密钥等|
@@ -99,6 +101,7 @@ systemctl enable docker
 ```
 --cert_domain=xxx.com \
 --cert_mode=dns \
+--cert_key_length=ec-256 \
 --dns_provider=dns_cf \
 --DNS_CF_Email=xxx@xx.com \
 --DNS_CF_Key=xxxxx \
@@ -108,6 +111,7 @@ systemctl enable docker
 ```
 --cert_domain=xxx.com \
 --cert_mode=dns \
+--cert_key_length=ec-256 \
 --dns_provider=dns_dp \
 --DNS_DP_Id=111 \
 --DNS_DP_Key=xxxxx \
