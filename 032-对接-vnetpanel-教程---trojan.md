@@ -44,6 +44,8 @@ trojan_remote_addr=127.0.0.1                 # trojan 反代地址，防止主�
 trojan_remote_port=80                        # trojan 反代端口，防止主动探测，务必搭建一个http服务
 
 forbidden_bit_torrent=true                   # 设为true可禁用bt下载
+
+default_dns=8.8.8.8,1.1.1.1                  # 配置默认dns，可在此配置流媒体解锁的dns，以逗号分隔
 ```
 
 ## 配置证书
