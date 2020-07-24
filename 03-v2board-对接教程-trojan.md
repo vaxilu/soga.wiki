@@ -86,8 +86,8 @@ cert_mode=dns                                # 申请模式
 cert_key_length=ec-256                       # 留空则申请RSA证书，填写ec-256或ec-384则申请ECC证书
 dns_provider=dns_cf                          # DNS 提供商
 
-DNS_CF_Email=xxx@xx.com                      # CF 邮箱，注意加 DNS_ 前缀
-DNS_CF_Key=xxxxx                             # CF API 密钥，注意加 DNS_ 前缀
+DNS_CF_Email=xxx@xx.com                      # CF 邮箱
+DNS_CF_Key=xxxxx                             # CF API 密钥
 ```
 
 >DNSPod 配置示例
@@ -97,8 +97,8 @@ cert_mode=dns                                # 申请模式
 cert_key_length=ec-256                       # 留空则申请RSA证书，填写ec-256或ec-384则申请ECC证书
 dns_provider=dns_dp                          # DNS 提供商
 
-DNS_DP_Id=111                                # DNSPod 用户 id，注意加 DNS_ 前缀
-DNS_DP_Key=xxxxx                             # DNSPod API 密钥，注意加 DNS_ 前缀
+DNS_DP_Id=111                                # DNSPod 用户 id
+DNS_DP_Key=xxxxx                             # DNSPod API 密钥
 ```
 
 其它的 DNS 服务商都能在这个页面找到：https://github.com/acmesh-official/acme.sh/wiki/dnsapi
