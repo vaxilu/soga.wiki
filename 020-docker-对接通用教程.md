@@ -52,6 +52,7 @@ systemctl enable docker
 |force_close_ssl|false|v2ray有效，设为true可强制关闭tls，即使前端开启tls，soga也不会开启tls，方便用户自行使用nginx、caddy等反代|
 |forbidden_bit_torrent|false|设为true可禁用bt下载|
 |default_dns|无|默认dns，可在此配置流媒体解锁的dns，以逗号分隔。例如：8.8.8.8,1.1.1.1|
+|dns_cache_time|10|自定义dns缓存时间，单位分钟，仅在设置了default_dns时有效，或者v2board设置了dns规则时也有效|
 |trojan_remote_addr|无|trojan配置，trojan反代地址|
 |trojan_remote_port|0|trojan配置，trojan反代端口|
 
