@@ -218,3 +218,24 @@ services:
       - "/etc/soga/:/etc/soga/"
 ```
 
+
+## docker-compose 常用命令
+>以下命令均需要在docker-compose.yml文件所在的目录下执行
+```
+docker-compose up                   # 前台启动soga，主要观察日志使用
+docker-compose up -d                # 后台启动soga，长期运行
+docker-compose logs --tail=500      # 截取输出最后500行日志
+docker-compose down                 # 停止并删除容器
+docker-compose restart              # 重启
+docker-compose pull                 # 更新
+```
+
+## docker-compose 更新流程
+>以下命令均需要在docker-compose.yml文件所在的目录下执行
+```
+# 首先更新
+docker-compose pull
+
+# 然后重启即可，docker-compose 会自动删除旧容器并启动新更新的镜像
+docker-compose restart
+```
