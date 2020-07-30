@@ -156,7 +156,7 @@ docker run --restart=always --name soga -d -v /etc/soga/:/etc/soga/ -p 80:80 -p 
 
 # docker 常用命令
 ```
-docker pull sprov065/soga           # 更新 soga 镜像，更新后记得重新启动soga
+docker pull sprov065/soga           # 更新 soga 镜像，更新后记得删除原镜像并重新启动soga
 docker ps                           # 查看正在运行的容器
 docker ps -a                        # 查看所有容器，包括已运行和未运行的
 docker logs name_or_id              # 查看容器日志
@@ -164,6 +164,20 @@ docker restart name_or_id           # 重启容器
 docker stop name_or_id              # 停止容器
 docker start name_or_id             # 启动容器
 docker rm name_or_id -f             # 强制删除容器
+```
+
+# docker 更新 soga 操作
+```
+# 拉取最新镜像
+docker pull sprov065/soga:latest
+
+# 或者指定版本，拉取前自行确认指定版本是否存在
+docker pull sprov065/soga:1.4.5
+
+# 强制删除当前正在运行的soga容器，name是你启动时设置的名称
+docker rm name -f
+
+# 然后再按照你原来的启动命令启动soga，此处省略
 ```
 
 # docker-compose.yml
