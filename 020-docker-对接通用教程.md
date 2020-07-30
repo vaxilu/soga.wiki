@@ -143,7 +143,7 @@ systemctl enable docker
 >**实际上与配置文件配置的内容完全相同**
 
 ```
-docker run --restart=always --name soga -d -v /etc/soga/:/etc/soga/ -p 80:80 -p 443:443 sprov065/soga \
+docker run --restart=on-failure --name soga -d -v /etc/soga/:/etc/soga/ -p 80:80 -p 443:443 sprov065/soga \
 --type=sspanel-uim \
 --server_type=v2ray \
 --api=webapi \
@@ -199,7 +199,7 @@ version: "3"
 services:
   soga:
     image: sprov065/soga:latest
-    restart: always
+    restart: on-failure
     ports:
       - "80:80"
       - "443:443"
