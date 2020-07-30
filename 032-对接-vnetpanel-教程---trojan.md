@@ -46,6 +46,7 @@ trojan_remote_port=80                        # trojan 反代端口，防止主�
 forbidden_bit_torrent=true                   # 设为true可禁用bt下载
 
 default_dns=8.8.8.8,1.1.1.1                  # 配置默认dns，可在此配置流媒体解锁的dns，以逗号分隔
+dns_cache_time=10                            # 自定义dns缓存时间，单位分钟，仅在设置了default_dns时有效，或者v2board设置了dns规则时也有效
 ```
 
 ## 配置证书
