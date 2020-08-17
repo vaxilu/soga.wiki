@@ -56,6 +56,7 @@ systemctl enable docker
 |trojan_remote_addr|无|trojan配置，trojan反代地址|
 |trojan_remote_port|0|trojan配置，trojan反代端口|
 |v2ray_reduce_memory|false|v2ray配置，在已降低内存的基础上进一步降低内存使用，启用后客户端时间误差要求不超过15秒|
+|tls_alpn|h2,http/1.1|tls ALPN 配置，不懂的话保持默认即可，以逗号分隔|
 
 ## 证书配置参数
 >**若未开启 tls，则无需配置证书**
