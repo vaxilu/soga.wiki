@@ -1,1 +1,1 @@
-Welcome to the soga wiki!
+教程请移步 https://doc.sprov.xyz
